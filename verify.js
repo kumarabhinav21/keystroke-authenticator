@@ -69,6 +69,8 @@ button.addEventListener("click", function () {
   }
   match.innerText = `Matched : ${m}/${timings.length}`;
   let similarity = (m / timings.length) * 100;
+  expected.innerText = `Expected Timings : ${savedTimings}`;
+  result.innerText = `Result Timings : ${timings}`;
   similar.innerText = `Similarity: ${similarity.toFixed(2)}%`;
   input.value = "";
   timings.length = 0;

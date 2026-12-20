@@ -63,7 +63,7 @@ button.addEventListener("click", function () {
     let avg = average(samples);
     localStorage.setItem("rhythmProfile", JSON.stringify(avg));
     localStorage.setItem("passphrase", store);
-    result.textContent = avg;
+    result.textContent = `Collected timings : ${avg}`;
     localStorage.setItem("tolerance", tolerance.value);
     verify.disabled = false;
   }
