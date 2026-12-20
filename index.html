@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keystroke Authenticator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Keystroke Authenticator</h1>
+
+    <input type="text" id="passphrase" placeholder="Enter your passphrase" />
+    <button id="submit">Submit</button>
+    <button id="enroll">Re-Enroll</button>
+    <label for="tolerance">Timing tolerance</label>
+    <input type="range" id="tolerance" min="10" max="100" value="30" />
+
+    <span id="toleranceValue">30%</span>
+    <p id="result"></p>
+    <p id="collected">Samples collected: 0/3</p>
+
+    <button id="verify" disabled>Proceed to Verification</button>
+    <script src="script.js"></script>
+  </body>
+</html>
